@@ -28,6 +28,7 @@ The public research commons of the Adaptive Philosophy Foundation. Only content 
 ## Structure
 - `consciousness/`: Consciousness
 - `consciousness/biophysics/`: Biophysics of experience
+- `consciousness/brain-technology-interfaces/`: Brain-technology interfaces
 - `identity/bubble-of-awareness/`: Identity and the bubble of awareness
 - `present-moment-field/`: Present-moment field
 - `hypnosis/generative-trance/`: Hypnosis: generative trance
@@ -35,7 +36,7 @@ The public research commons of the Adaptive Philosophy Foundation. Only content 
 - `quantum-mechanics/`: Quantum mechanics
 - `hindu-mysticism-ethics/`: Hindu mysticism and ethics
 - `rawls/`: John Rawls
-- `longevity/`: Longevity research
+- `longevity/`: Longevity and health research
 
 Each `.org` file starts with `#+title:` and the status line:
 `#+TODO: TODO IN-PROGRESS IN-REVIEW MAKE-PUBLIC | DONE MADE-PUBLIC CANCELLED`
