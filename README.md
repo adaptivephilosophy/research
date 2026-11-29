@@ -20,6 +20,18 @@ The scope reaches beyond Earth to all consciousness in the universe. Principle o
 
 The public research commons of the Adaptive Philosophy Foundation. Only content approved for publication (`MADE-PUBLIC`) is placed here. Fork it, add your research, and open a pull request to contribute back.
 
+
+
+## Not political / Your fork, your voice
+
+The Adaptive Philosophy Foundation's work is not a political program. It does not require a political affiliation.
+
+**Your fork, your voice:** anyone may fork this public research and speak in their own voice.
+
+Personal philosophical discussion is welcome. The Foundation does not promote or endorse any member's views as its own, and no organizational endorsement of individual views is implied.
+
+Related public topic folders already in this repository include `consciousness/` (including biophysics and brain-technology interfaces), `longevity/`, and the Philosophy of the collective section above. This pull request adds public entries for the education plan, the elf portal concept, tools we use, and these principles. Private, personal, health, finance, and email material is left out.
+
 ## How to contribute
 1. Fork this repository.
 2. Put your research in the matching folder as org-mode files (see the pattern below).
@@ -37,6 +49,10 @@ The public research commons of the Adaptive Philosophy Foundation. Only content 
 - `hindu-mysticism-ethics/`: Hindu mysticism and ethics
 - `rawls/`: John Rawls
 - `longevity/`: Longevity and health research
+- `education-plan/`: Education plan (lifelong, open-access learning)
+- `elf-portal-concept/`: Elf portal concept only (no legal or sign-up terms)
+- `tools-we-use/`: Tools we use (products and systems the foundation actually uses)
+- `principles/`: Not political / Your fork, your voice
 
 Each `.org` file starts with `#+title:` and the status line:
 `#+TODO: TODO IN-PROGRESS IN-REVIEW MAKE-PUBLIC | DONE MADE-PUBLIC CANCELLED`

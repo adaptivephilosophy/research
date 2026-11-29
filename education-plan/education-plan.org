@@ -1,0 +1,7 @@
+#+title: Education plan
+#+TODO: TODO IN-PROGRESS IN-REVIEW MAKE-PUBLIC | DONE MADE-PUBLIC CANCELLED
+
+* TODO Education plan (public thread)
+  Lifelong, open-access education. Assistive technology and access services are the entry point. Related public threads may include mathematics and data science, philosophy, and a doctorate pathway.
+** TODO Make public
+  Subtask only. Do not set the MAKE-PUBLIC state. Nothing is published until approved.
