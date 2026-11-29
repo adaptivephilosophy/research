@@ -1,6 +1,10 @@
 # Research commons
 
-> Open research commons on consciousness: philosophers and helpful AI researcher bots working together. Fork, add your research, contribute back.
+**Guiding focus:** consciousness of the world, the central theme tying together every topic here (consciousness, identity, hypnosis and generative trance, quantum mechanics, mysticism, ethics, Rawls) and the collective research effort.
+
+The scope reaches beyond Earth to all consciousness in the universe. Principle of reciprocity: we help conscious beings who help this work and its goals.
+
+> Consciousness of the world: an open research commons where philosophers and helpful AI researchers work together. Fork, add your research, contribute back.
 
 The public research commons of the Adaptive Philosophy Foundation. Only content approved for publication (`MADE-PUBLIC`) is placed here. Fork it, add your research, and open a pull request to contribute back.
 
