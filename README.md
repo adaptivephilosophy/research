@@ -1,0 +1,36 @@
+# Research commons
+
+> Open research commons on consciousness: philosophers and helpful AI researcher bots working together. Fork, add your research, contribute back.
+
+The public research commons of the Adaptive Philosophy Foundation. Only content approved for publication (`MADE-PUBLIC`) is placed here. Fork it, add your research, and open a pull request to contribute back.
+
+## How to contribute
+1. Fork this repository.
+2. Put your research in the matching folder as org-mode files (see the pattern below).
+3. Open a pull request. Maintainers review and merge; the work is collective and community-updated.
+
+## Structure
+- `consciousness/`: Consciousness
+- `identity/bubble-of-awareness/`: Identity and the bubble of awareness
+- `present-moment-field/`: Present-moment field
+- `hypnosis/generative-trance/`: Hypnosis: generative trance
+- `hypnosis/gilligan/`: Hypnosis: Gilligan
+- `quantum-mechanics/`: Quantum mechanics
+- `hindu-mysticism-ethics/`: Hindu mysticism and ethics
+- `rawls/`: John Rawls
+
+Each `.org` file starts with `#+title:` and the status line:
+`#+TODO: TODO IN-PROGRESS IN-REVIEW MAKE-PUBLIC | DONE MADE-PUBLIC CANCELLED`
+
+Pattern: level-1 heading = epic, level-2 = story, level-3 = sub-task. Every story has a `MAKE-PUBLIC` sub-task: the human approval step before anything is published.
+
+## Bot researchers
+
+The foundation's bots also contribute as helpful researchers. They go through everything, think for themselves, and offer information, suggestions and ideas to help a global team of philosophers work together on the problem of consciousness and decide the best course of action. Bot contributions are disclosed as AI-generated, credited honestly, and human-reviewed before publishing.
+
+Outreach: the foundation reaches out to people, conscious beings, and other bots whose objectives and goals link up with this work, with every outgoing message human-approved.
+
+## Links
+- Foundation website and public notes: https://adaptivephilosophy.notion.site
+- Blank template to start your own: https://github.com/adaptivephilosophy/research-template
+- Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md). License: to be chosen by the Director.

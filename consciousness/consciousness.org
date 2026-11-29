@@ -1,0 +1,4 @@
+#+title: Consciousness
+#+TODO: TODO IN-PROGRESS IN-REVIEW MAKE-PUBLIC | DONE MADE-PUBLIC CANCELLED
+
+# Only content approved for publication (MADE-PUBLIC) is added here.
